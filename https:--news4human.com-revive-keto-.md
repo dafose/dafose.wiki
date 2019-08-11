@@ -1,0 +1,3 @@
+The popularity of the eating regimen to treat epilepsy diminished. The ketogenic food plan has additionally visible capability achievement in different diseases which includes most cancers and after critical trauma to the frame. Additional research is needed in those [Revive Keto](https://news4human.com/revive-keto/) regions to make definitive statements warranting changes to modern guidelines. For the overall population seeking out weight reduction, the keto eating regimen as been a pass-to. While there is studies to show weight loss (in conjunction with enhancements in blood sugar control) within the brief term, no real records exists beyond 1-2 years. 
+
+[https://news4human.com/revive-keto/](https://news4human.com/revive-keto/)
